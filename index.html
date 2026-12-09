@@ -393,21 +393,14 @@
         <div class="bulb"></div>
     </div>
 
-    <!-- Top Floating Controls (Music & Customize) -->
+    <!-- Top Floating Music Control -->
     <header class="fixed top-3 right-3 sm:top-4 sm:right-4 z-40 flex items-center gap-2"
         style="padding-top: env(safe-area-inset-top);">
         <button id="musicToggleBtn" onclick="toggleMusic()"
             class="flex items-center gap-1.5 sm:gap-2 px-3.5 py-2.5 sm:py-2 rounded-full bg-black/55 backdrop-blur-md border border-amber-200/30 text-amber-100 text-xs sm:text-sm font-medium shadow-lg hover:bg-amber-900/40 transition active:scale-95 min-h-[40px]"
             title="Bật/Tắt nhạc hộp nhạc Giáng Sinh">
             <i id="musicIcon" data-lucide="volume-x" class="w-4 h-4 text-amber-300 shrink-0"></i>
-            <span id="musicLabel" class="inline">Nhạc</span>
-        </button>
-
-        <button onclick="openCustomizeModal()"
-            class="flex items-center gap-1.5 px-3.5 py-2.5 sm:py-2 rounded-full bg-black/55 backdrop-blur-md border border-amber-200/30 text-amber-100 text-xs sm:text-sm font-medium shadow-lg hover:bg-amber-900/40 transition active:scale-95 min-h-[40px]"
-            title="Tùy chỉnh lời chúc và tên">
-            <i data-lucide="pen-line" class="w-4 h-4 text-amber-300 shrink-0"></i>
-            <span class="inline"></span>
+            <span id="musicLabel" class="inline">Nhạc Giáng Sinh</span>
         </button>
     </header>
 
@@ -420,7 +413,7 @@
                 <i data-lucide="sparkles" class="w-3.5 h-3.5 shrink-0"></i> Mùa Đông Đầu Tiên Cùng Nhau
             </span>
             <h1 class="font-serif-display text-3xl sm:text-5xl font-semibold text-amber-50 tracking-wide leading-tight">
-                Một lá thư nhỏ gửi <span id="introRecipientName" class="italic text-amber-300">Chíp</span>
+                Một lá thư nhỏ gửi <span class="italic text-amber-300">Chíp</span>
             </h1>
             <p class="text-sm sm:text-base text-stone-300/90 font-light leading-relaxed">
                 Anh không giỏi viết văn tay, nên làm cái web nhỏ này thay lời muốn nói nhân dịp Noel với kỉ niệm 1 tháng
@@ -464,7 +457,7 @@
             </div>
 
             <h2 class="font-serif-display text-3xl sm:text-5xl font-bold text-amber-50 leading-tight">
-                30 Ngày Bên <span id="heroRecipientName" class="text-amber-300 italic">Chíp</span>
+                30 Ngày Bên <span class="text-amber-300 italic">Chíp</span>
             </h2>
             <p class="text-stone-300 text-sm sm:text-base max-w-xl mx-auto leading-relaxed px-1">
                 Từ ngày <span id="displayStartDate" class="text-amber-200 font-medium">01/11/2026</span> đến mùa Noel
@@ -639,82 +632,10 @@
         </footer>
     </div>
 
-    <!-- CUSTOMIZE MODAL (Allows sender to personalize names, date, letter & gift) -->
-    <div id="customizeModal"
-        class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4 overflow-y-auto">
-        <div
-            class="bg-[#132224] border-t sm:border border-amber-300/30 rounded-t-3xl sm:rounded-3xl max-w-lg w-full p-5 sm:p-7 text-stone-100 shadow-2xl space-y-4 max-h-[92dvh] flex flex-col">
-            <div class="flex items-center justify-between border-b border-white/10 pb-3 shrink-0">
-                <div class="flex items-center gap-2">
-                    <i data-lucide="sparkles" class="w-5 h-5 text-amber-300"></i>
-                    <h3 class="font-serif-display text-xl sm:text-2xl font-semibold text-amber-100"></h3>
-                </div>
-                <button onclick="closeCustomizeModal()"
-                    class="p-2 rounded-full hover:bg-white/10 text-stone-400 hover:text-white active:scale-95">
-                    <i data-lucide="x" class="w-5 h-5"></i>
-                </button>
-            </div>
-
-            <div class="space-y-3.5 text-sm overflow-y-auto pr-1 flex-1">
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                    <div>
-                        <label class="block text-xs text-amber-200/80 mb-1">Chíp tồ</label>
-                        <input id="inputRecipient" type="text"
-                            class="w-full px-3.5 py-2.5 rounded-xl bg-black/30 border border-white/15 focus:border-amber-300 outline-none text-white text-base"
-                            placeholder="VD: Minh Anh">
-                    </div>
-                    <div>
-                        <label class="block text-xs text-amber-200/80 mb-1">Nẻd</label>
-                        <input id="inputSender" type="text"
-                            class="w-full px-3.5 py-2.5 rounded-xl bg-black/30 border border-white/15 focus:border-amber-300 outline-none text-white text-base"
-                            placeholder="VD: Hoàng Nam">
-                    </div>
-                </div>
-
-                <div>
-                    <label class="block text-xs text-amber-200/80 mb-1">Ngày bắt đầu quen nhau</label>
-                    <input id="inputStartDate" type="date"
-                        class="w-full px-3.5 py-2.5 rounded-xl bg-black/30 border border-white/15 focus:border-amber-300 outline-none text-white text-base">
-                </div>
-
-                <div>
-                    <label class="block text-xs text-amber-200/80 mb-1">Nội dung thư tay (Mỗi đoạn cách nhau 1 dòng
-                        trống)</label>
-                    <textarea id="inputLetter" rows="4"
-                        class="w-full px-3.5 py-2.5 rounded-xl bg-black/30 border border-white/15 focus:border-amber-300 outline-none text-white text-base leading-relaxed"></textarea>
-                </div>
-
-                <div>
-                    <label class="block text-xs text-amber-200/80 mb-1">Nội dung Phiếu Hẹn Hò / Quà Tặng</label>
-                    <input id="inputVoucher" type="text"
-                        class="w-full px-3.5 py-2.5 rounded-xl bg-black/30 border border-white/15 focus:border-amber-300 outline-none text-white text-base">
-                </div>
-            </div>
-
-            <div
-                class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5 pt-3 border-t border-white/10 shrink-0">
-                <button onclick="copyShareableLink()"
-                    class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-amber-200 text-xs font-medium flex items-center justify-center gap-1.5 transition active:scale-95">
-                    <i data-lucide="link" class="w-4 h-4"></i>
-                    <span id="copyLinkText"></span>
-                </button>
-
-                <div class="flex items-center justify-end gap-2">
-                    <button onclick="resetToDefault()"
-                        class="px-3.5 py-2.5 rounded-xl text-xs text-stone-400 hover:text-white">Mặc định</button>
-                    <button onclick="saveCustomization()"
-                        class="flex-1 sm:flex-initial px-5 py-2.5 rounded-xl bg-amber-300 hover:bg-amber-200 text-stone-950 font-semibold text-sm shadow-md transition active:scale-95">
-                        Lưu thay đổi
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
-
     <!-- Toast Notification -->
     <div id="toastBanner"
         class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 w-max max-w-[90vw] text-center px-5 py-2.5 rounded-full bg-amber-200 text-stone-950 font-medium text-xs sm:text-sm shadow-xl opacity-0 pointer-events-none transition-all duration-300">
-        Đã lưu thay đổi!
+        Đã xác nhận!
     </div>
 
     <script>
@@ -762,26 +683,16 @@
         let cardData = { ...DEFAULT_DATA };
         let envelopeOpened = false;
 
-        // --- 2. LOAD & SAVE DATA (URL Hash + LocalStorage) ---
+        // --- 2. LOAD REDEEMED STATE ---
         function loadCardData() {
             try {
-                // Check URL query parameter first (?data=...)
-                const params = new URLSearchParams(window.location.search);
-                const encoded = params.get("d");
-                if (encoded) {
-                    const decodedStr = decodeURIComponent(escape(atob(encoded)));
-                    const parsed = JSON.parse(decodedStr);
-                    cardData = { ...DEFAULT_DATA, ...parsed };
-                    return;
-                }
-                // Otherwise check localStorage
                 const saved = localStorage.getItem("noel_1month_card_v1");
                 if (saved) {
-                    cardData = { ...DEFAULT_DATA, ...JSON.parse(saved) };
+                    const parsed = JSON.parse(saved);
+                    cardData.redeemed = Boolean(parsed.redeemed);
                 }
             } catch (e) {
-                console.warn("Could not parse saved card data, using defaults.", e);
-                cardData = { ...DEFAULT_DATA };
+                console.warn("Could not read saved voucher state, using defaults.", e);
             }
         }
 
@@ -836,7 +747,6 @@
             const now = new Date();
             let diffMs = now - start;
 
-            // Fallback if future date is selected
             if (diffMs < 0) diffMs = 0;
 
             const totalSeconds = Math.floor(diffMs / 1000);
@@ -864,7 +774,6 @@
             const envelopeBox = document.getElementById("envelopeBox");
             if (envelopeBox) envelopeBox.classList.add("is-open");
 
-            // Start soft Christmas chime music automatically on user interaction
             if (!isPlayingMusic) {
                 startMusicBox();
             }
@@ -960,7 +869,7 @@
         window.redeemVoucher = function () {
             cardData.redeemed = true;
             try {
-                localStorage.setItem("noel_1month_card_v1", JSON.stringify(cardData));
+                localStorage.setItem("noel_1month_card_v1", JSON.stringify({ redeemed: true }));
             } catch (e) { }
             updateRedeemedUI();
             playSoftBell();
@@ -983,38 +892,37 @@
         let melodyTimer = null;
         let noteIndex = 0;
 
-        // "We Wish You a Merry Christmas" gentle music box notes (Hz, duration in beats)
         const MELODY = [
-            { f: 261.63, d: 1 }, // C4
-            { f: 349.23, d: 1 }, // F4
-            { f: 349.23, d: 0.5 },
-            { f: 392.00, d: 0.5 }, // G4
-            { f: 349.23, d: 0.5 },
-            { f: 329.63, d: 0.5 }, // E4
-            { f: 293.66, d: 1 }, // D4
-            { f: 293.66, d: 1 },
-            { f: 293.66, d: 1 },
-            { f: 392.00, d: 1 }, // G4
-            { f: 392.00, d: 0.5 },
-            { f: 440.00, d: 0.5 }, // A4
-            { f: 392.00, d: 0.5 },
-            { f: 349.23, d: 0.5 }, // F4
-            { f: 329.63, d: 1 }, // E4
-            { f: 261.63, d: 1 }, // C4
             { f: 261.63, d: 1 },
-            { f: 440.00, d: 1 }, // A4
+            { f: 349.23, d: 1 },
+            { f: 349.23, d: 0.5 },
+            { f: 392.00, d: 0.5 },
+            { f: 349.23, d: 0.5 },
+            { f: 329.63, d: 0.5 },
+            { f: 293.66, d: 1 },
+            { f: 293.66, d: 1 },
+            { f: 293.66, d: 1 },
+            { f: 392.00, d: 1 },
+            { f: 392.00, d: 0.5 },
             { f: 440.00, d: 0.5 },
-            { f: 493.88, d: 0.5 }, // B4
+            { f: 392.00, d: 0.5 },
+            { f: 349.23, d: 0.5 },
+            { f: 329.63, d: 1 },
+            { f: 261.63, d: 1 },
+            { f: 261.63, d: 1 },
+            { f: 440.00, d: 1 },
             { f: 440.00, d: 0.5 },
-            { f: 392.00, d: 0.5 }, // G4
-            { f: 349.23, d: 1 }, // F4
-            { f: 293.66, d: 1 }, // D4
+            { f: 493.88, d: 0.5 },
+            { f: 440.00, d: 0.5 },
+            { f: 392.00, d: 0.5 },
+            { f: 349.23, d: 1 },
+            { f: 293.66, d: 1 },
             { f: 261.63, d: 0.5 },
             { f: 261.63, d: 0.5 },
-            { f: 293.66, d: 1 }, // D4
-            { f: 392.00, d: 1 }, // G4
-            { f: 329.63, d: 1 }, // E4
-            { f: 349.23, d: 2 }  // F4
+            { f: 293.66, d: 1 },
+            { f: 392.00, d: 1 },
+            { f: 329.63, d: 1 },
+            { f: 349.23, d: 2 }
         ];
 
         function initAudioContext() {
@@ -1036,7 +944,7 @@
             const gain = audioCtx.createGain();
 
             osc.type = "sine";
-            osc.frequency.setValueAtTime(freq * 2, now); // High octave music box chime
+            osc.frequency.setValueAtTime(freq * 2, now);
 
             gain.gain.setValueAtTime(0.001, now);
             gain.gain.exponentialRampToValueAtTime(0.055, now + 0.02);
@@ -1108,74 +1016,6 @@
             refreshIcons();
         }
 
-        // --- 8. CUSTOMIZE MODAL & SHAREABLE LINK ---
-        window.openCustomizeModal = function () {
-            document.getElementById("inputRecipient").value = cardData.recipient;
-            document.getElementById("inputSender").value = cardData.sender;
-            document.getElementById("inputStartDate").value = cardData.startDate;
-            document.getElementById("inputLetter").value = cardData.letter;
-            document.getElementById("inputVoucher").value = cardData.voucher;
-            document.getElementById("customizeModal").classList.remove("hidden");
-        };
-
-        window.closeCustomizeModal = function () {
-            document.getElementById("customizeModal").classList.add("hidden");
-        };
-
-        window.saveCustomization = function () {
-            cardData.recipient = document.getElementById("inputRecipient").value || "Em";
-            cardData.sender = document.getElementById("inputSender").value || "Anh";
-            cardData.startDate = document.getElementById("inputStartDate").value || "2026-11-01";
-            cardData.letter = document.getElementById("inputLetter").value || DEFAULT_DATA.letter;
-            cardData.voucher = document.getElementById("inputVoucher").value || DEFAULT_DATA.voucher;
-
-            try {
-                localStorage.setItem("noel_1month_card_v1", JSON.stringify(cardData));
-            } catch (e) { }
-            renderCardContent();
-            updateCounter();
-            closeCustomizeModal();
-            showToast("Đã cập nhật nội dung thiệp!");
-        };
-
-        window.resetToDefault = function () {
-            cardData = { ...DEFAULT_DATA };
-            try {
-                localStorage.removeItem("noel_1month_card_v1");
-            } catch (e) { }
-            window.history.replaceState({}, "", window.location.pathname);
-            openCustomizeModal();
-            renderCardContent();
-            updateCounter();
-            showToast("Đã khôi phục nội dung mặc định!");
-        };
-
-        window.copyShareableLink = function () {
-            saveCustomization();
-            const payload = {
-                recipient: cardData.recipient,
-                sender: cardData.sender,
-                startDate: cardData.startDate,
-                letter: cardData.letter,
-                voucher: cardData.voucher
-            };
-            const encoded = btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
-            const shareUrl = `${window.location.origin}${window.location.pathname}?d=${encodeURIComponent(encoded)}`;
-
-            // Fallback clipboard copy compatible with iframe restrictions
-            const tempInput = document.createElement("textarea");
-            tempInput.value = shareUrl;
-            document.body.appendChild(tempInput);
-            tempInput.select();
-            try {
-                document.execCommand("copy");
-                showToast("Đã sao chép đường link mang nội dung riêng của bạn!");
-            } catch (err) {
-                showToast("Không thể tự động sao chép, hãy copy URL trên thanh địa chỉ.");
-            }
-            document.body.removeChild(tempInput);
-        };
-
         function showToast(msg) {
             const toast = document.getElementById("toastBanner");
             if (!toast) return;
@@ -1188,7 +1028,7 @@
             }, 3000);
         }
 
-        // --- 9. FALLING SNOW CANVAS ---
+        // --- 8. FALLING SNOW CANVAS ---
         const canvas = document.getElementById("snowCanvas");
         const ctx = canvas ? canvas.getContext("2d") : null;
         let snowflakes = [];
@@ -1258,7 +1098,7 @@
             }
         }
 
-        // --- 10. INITIALIZE ON LOAD ---
+        // --- 9. INITIALIZE ON LOAD ---
         function initApp() {
             loadCardData();
             renderCardContent();
