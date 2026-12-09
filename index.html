@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
@@ -9,7 +10,9 @@
     <!-- Google Fonts supporting full Vietnamese diacritics -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Dancing+Script:wght@500;600;700&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Dancing+Script:wght@500;600;700&family=Quicksand:wght@400;500;600&display=swap"
+        rel="stylesheet">
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
 
@@ -108,8 +111,15 @@
         }
 
         @keyframes twinkle {
-            0% { opacity: 0.35; transform: scale(0.92); }
-            100% { opacity: 1; transform: scale(1.08); }
+            0% {
+                opacity: 0.35;
+                transform: scale(0.92);
+            }
+
+            100% {
+                opacity: 1;
+                transform: scale(1.08);
+            }
         }
 
         /* 3D Envelope Styling */
@@ -259,7 +269,7 @@
         /* Vintage Cotton Paper Texture */
         .letter-paper {
             background-color: var(--paper-cream);
-            background-image: 
+            background-image:
                 radial-gradient(rgba(196, 164, 115, 0.14) 1px, transparent 0),
                 linear-gradient(to bottom, rgba(235, 220, 194, 0.25), rgba(252, 248, 240, 0.6));
             background-size: 24px 24px, 100% 100%;
@@ -279,8 +289,15 @@
 
         /* Ornaments Animation */
         @keyframes swing {
-            0%, 100% { transform: rotate(-4deg); }
-            50% { transform: rotate(4deg); }
+
+            0%,
+            100% {
+                transform: rotate(-4deg);
+            }
+
+            50% {
+                transform: rotate(4deg);
+            }
         }
 
         .ornament-swing {
@@ -300,11 +317,27 @@
 
         /* Gift Box Shake */
         @keyframes giftWobble {
-            0%, 100% { transform: rotate(0deg) scale(1); }
-            20% { transform: rotate(-5deg) scale(1.04); }
-            40% { transform: rotate(5deg) scale(1.04); }
-            60% { transform: rotate(-3deg) scale(1.02); }
-            80% { transform: rotate(3deg) scale(1.02); }
+
+            0%,
+            100% {
+                transform: rotate(0deg) scale(1);
+            }
+
+            20% {
+                transform: rotate(-5deg) scale(1.04);
+            }
+
+            40% {
+                transform: rotate(5deg) scale(1.04);
+            }
+
+            60% {
+                transform: rotate(-3deg) scale(1.02);
+            }
+
+            80% {
+                transform: rotate(3deg) scale(1.02);
+            }
         }
 
         .gift-wobble:hover {
@@ -327,15 +360,18 @@
         ::-webkit-scrollbar {
             width: 6px;
         }
+
         ::-webkit-scrollbar-track {
             background: #0c1618;
         }
+
         ::-webkit-scrollbar-thumb {
             background: #4e3b28;
             border-radius: 999px;
         }
     </style>
 </head>
+
 <body class="selection:bg-amber-200 selection:text-amber-950">
 
     <!-- Falling Snow Canvas -->
@@ -343,36 +379,52 @@
 
     <!-- Warm Fairy Lights at Top -->
     <div class="fairy-lights" aria-hidden="true">
-        <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
-        <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
-        <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
-        <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
     </div>
 
     <!-- Top Floating Controls (Music & Customize) -->
-    <header class="fixed top-3 right-3 sm:top-4 sm:right-4 z-40 flex items-center gap-2" style="padding-top: env(safe-area-inset-top);">
-        <button id="musicToggleBtn" onclick="toggleMusic()" class="flex items-center gap-1.5 sm:gap-2 px-3.5 py-2.5 sm:py-2 rounded-full bg-black/55 backdrop-blur-md border border-amber-200/30 text-amber-100 text-xs sm:text-sm font-medium shadow-lg hover:bg-amber-900/40 transition active:scale-95 min-h-[40px]" title="Bật/Tắt nhạc hộp nhạc Giáng Sinh">
+    <header class="fixed top-3 right-3 sm:top-4 sm:right-4 z-40 flex items-center gap-2"
+        style="padding-top: env(safe-area-inset-top);">
+        <button id="musicToggleBtn" onclick="toggleMusic()"
+            class="flex items-center gap-1.5 sm:gap-2 px-3.5 py-2.5 sm:py-2 rounded-full bg-black/55 backdrop-blur-md border border-amber-200/30 text-amber-100 text-xs sm:text-sm font-medium shadow-lg hover:bg-amber-900/40 transition active:scale-95 min-h-[40px]"
+            title="Bật/Tắt nhạc hộp nhạc Giáng Sinh">
             <i id="musicIcon" data-lucide="volume-x" class="w-4 h-4 text-amber-300 shrink-0"></i>
             <span id="musicLabel" class="inline">Nhạc</span>
         </button>
 
-        <button onclick="openCustomizeModal()" class="flex items-center gap-1.5 px-3.5 py-2.5 sm:py-2 rounded-full bg-black/55 backdrop-blur-md border border-amber-200/30 text-amber-100 text-xs sm:text-sm font-medium shadow-lg hover:bg-amber-900/40 transition active:scale-95 min-h-[40px]" title="Tùy chỉnh lời chúc và tên">
+        <button onclick="openCustomizeModal()"
+            class="flex items-center gap-1.5 px-3.5 py-2.5 sm:py-2 rounded-full bg-black/55 backdrop-blur-md border border-amber-200/30 text-amber-100 text-xs sm:text-sm font-medium shadow-lg hover:bg-amber-900/40 transition active:scale-95 min-h-[40px]"
+            title="Tùy chỉnh lời chúc và tên">
             <i data-lucide="pen-line" class="w-4 h-4 text-amber-300 shrink-0"></i>
             <span class="inline">Tùy chỉnh</span>
         </button>
     </header>
 
     <!-- STAGE 1: OPENING ENVELOPE SCREEN -->
-    <main id="envelopeStage" class="relative z-20 min-h-[100dvh] flex flex-col items-center justify-center px-4 pt-16 pb-10 text-center transition-all duration-700">
+    <main id="envelopeStage"
+        class="relative z-20 min-h-[100dvh] flex flex-col items-center justify-center px-4 pt-16 pb-10 text-center transition-all duration-700">
         <div class="mb-5 sm:mb-6 space-y-2 max-w-md px-1">
-            <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-amber-500/15 border border-amber-300/30 text-amber-200 text-[11px] sm:text-xs tracking-widest uppercase">
+            <span
+                class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-amber-500/15 border border-amber-300/30 text-amber-200 text-[11px] sm:text-xs tracking-widest uppercase">
                 <i data-lucide="sparkles" class="w-3.5 h-3.5 shrink-0"></i> Mùa Đông Đầu Tiên Cùng Nhau
             </span>
             <h1 class="font-serif-display text-3xl sm:text-5xl font-semibold text-amber-50 tracking-wide leading-tight">
                 Một lá thư nhỏ gửi <span id="introRecipientName" class="italic text-amber-300">Chíp</span>
             </h1>
             <p class="text-sm sm:text-base text-stone-300/90 font-light leading-relaxed">
-                Thay cho những dòng viết vội trên giấy, anh gói ghém chút ấm áp mùa Giáng Sinh và 1 tháng bên nhau vào đây...
+                Anh không giỏi viết văn tay, nên làm cái web nhỏ này thay lời muốn nói nhân dịp Noel với kỉ niệm 1 tháng
+                của tụi mình.
             </p>
         </div>
 
@@ -391,18 +443,21 @@
             </div>
         </div>
 
-        <button onclick="openEnvelope()" class="mt-6 group inline-flex items-center justify-center gap-2 w-full max-w-xs sm:w-auto px-6 py-3.5 rounded-full bg-gradient-to-r from-amber-300 via-amber-200 to-amber-300 text-stone-900 font-semibold text-sm shadow-lg shadow-amber-500/20 hover:shadow-amber-400/40 transition transform hover:-translate-y-0.5 active:scale-95">
+        <button onclick="openEnvelope()"
+            class="mt-6 group inline-flex items-center justify-center gap-2 w-full max-w-xs sm:w-auto px-6 py-3.5 rounded-full bg-gradient-to-r from-amber-300 via-amber-200 to-amber-300 text-stone-900 font-semibold text-sm shadow-lg shadow-amber-500/20 hover:shadow-amber-400/40 transition transform hover:-translate-y-0.5 active:scale-95">
             <span>Chạm vào con dấu để mở thư</span>
             <i data-lucide="mail-open" class="w-4 h-4 transition-transform group-hover:rotate-12"></i>
         </button>
     </main>
 
     <!-- STAGE 2: FULL KEEPSAKE EXPERIENCE (Hidden initially) -->
-    <div id="keepsakeStage" class="hidden relative z-20 max-w-3xl mx-auto px-4 sm:px-6 pt-20 sm:pt-16 pb-24 space-y-11 sm:space-y-14">
+    <div id="keepsakeStage"
+        class="hidden relative z-20 max-w-3xl mx-auto px-4 sm:px-6 pt-20 sm:pt-16 pb-24 space-y-11 sm:space-y-14">
 
         <!-- Section 1: 1-Month & Christmas Milestone Banner -->
         <section class="fade-up text-center space-y-3 sm:space-y-4">
-            <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 py-1.5 rounded-full bg-rose-950/70 border border-amber-300/30 text-amber-200 text-xs sm:text-sm shadow-md">
+            <div
+                class="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 py-1.5 rounded-full bg-rose-950/70 border border-amber-300/30 text-amber-200 text-xs sm:text-sm shadow-md">
                 <span>🎄</span>
                 <span>Kỉ Niệm 1 Tháng &amp; Giáng Sinh Đầu Tiên</span>
                 <span>✨</span>
@@ -412,25 +467,34 @@
                 30 Ngày Bên <span id="heroRecipientName" class="text-amber-300 italic">Chíp</span>
             </h2>
             <p class="text-stone-300 text-sm sm:text-base max-w-xl mx-auto leading-relaxed px-1">
-                Từ ngày <span id="displayStartDate" class="text-amber-200 font-medium">01/11/2026</span> đến mùa Noel năm nay, từng khoảnh khắc có em đều trở nên dịu dàng hơn.
+                Từ ngày <span id="displayStartDate" class="text-amber-200 font-medium">01/11/2026</span> đến mùa Noel
+                năm nay, từng khoảnh khắc có em đều trở nên dịu dàng hơn.
             </p>
 
             <!-- Live Animated Time Counter -->
             <div class="grid grid-cols-4 gap-2 sm:gap-4 max-w-lg mx-auto pt-2">
-                <div class="bg-white/5 backdrop-blur-md border border-amber-200/20 rounded-2xl p-2.5 sm:p-4 shadow-inner">
-                    <div id="countDays" class="font-serif-display text-2xl sm:text-4xl font-bold text-amber-300">30</div>
+                <div
+                    class="bg-white/5 backdrop-blur-md border border-amber-200/20 rounded-2xl p-2.5 sm:p-4 shadow-inner">
+                    <div id="countDays" class="font-serif-display text-2xl sm:text-4xl font-bold text-amber-300">30
+                    </div>
                     <div class="text-[10px] sm:text-xs text-stone-300 uppercase tracking-wider mt-1">Ngày</div>
                 </div>
-                <div class="bg-white/5 backdrop-blur-md border border-amber-200/20 rounded-2xl p-2.5 sm:p-4 shadow-inner">
-                    <div id="countHours" class="font-serif-display text-2xl sm:text-4xl font-bold text-amber-300">00</div>
+                <div
+                    class="bg-white/5 backdrop-blur-md border border-amber-200/20 rounded-2xl p-2.5 sm:p-4 shadow-inner">
+                    <div id="countHours" class="font-serif-display text-2xl sm:text-4xl font-bold text-amber-300">00
+                    </div>
                     <div class="text-[10px] sm:text-xs text-stone-300 uppercase tracking-wider mt-1">Giờ</div>
                 </div>
-                <div class="bg-white/5 backdrop-blur-md border border-amber-200/20 rounded-2xl p-2.5 sm:p-4 shadow-inner">
-                    <div id="countMinutes" class="font-serif-display text-2xl sm:text-4xl font-bold text-amber-300">00</div>
+                <div
+                    class="bg-white/5 backdrop-blur-md border border-amber-200/20 rounded-2xl p-2.5 sm:p-4 shadow-inner">
+                    <div id="countMinutes" class="font-serif-display text-2xl sm:text-4xl font-bold text-amber-300">00
+                    </div>
                     <div class="text-[10px] sm:text-xs text-stone-300 uppercase tracking-wider mt-1">Phút</div>
                 </div>
-                <div class="bg-white/5 backdrop-blur-md border border-amber-200/20 rounded-2xl p-2.5 sm:p-4 shadow-inner">
-                    <div id="countSeconds" class="font-serif-display text-2xl sm:text-4xl font-bold text-amber-300">00</div>
+                <div
+                    class="bg-white/5 backdrop-blur-md border border-amber-200/20 rounded-2xl p-2.5 sm:p-4 shadow-inner">
+                    <div id="countSeconds" class="font-serif-display text-2xl sm:text-4xl font-bold text-amber-300">00
+                    </div>
                     <div class="text-[10px] sm:text-xs text-stone-300 uppercase tracking-wider mt-1">Giây</div>
                 </div>
             </div>
@@ -440,7 +504,8 @@
         <section class="fade-up">
             <div class="letter-paper rounded-2xl p-5 sm:p-11 md:p-14 transition-all">
                 <!-- Decorative Holly / Corner Header -->
-                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-amber-900/15 pb-3 sm:pb-4 mb-5 sm:mb-6">
+                <div
+                    class="flex flex-wrap items-center justify-between gap-2 border-b border-amber-900/15 pb-3 sm:pb-4 mb-5 sm:mb-6">
                     <div class="flex items-center gap-1.5 sm:gap-2 text-rose-900/80 text-xs sm:text-sm font-medium">
                         <i data-lucide="snowflake" class="w-4 h-4 text-amber-700 shrink-0"></i>
                         <span>Tháng 12, Mùa Giáng Sinh</span>
@@ -454,14 +519,16 @@
                 </h3>
 
                 <!-- Letter Paragraphs -->
-                <div id="letterBodyContainer" class="space-y-4 text-stone-800 text-[17px] sm:text-lg leading-relaxed font-serif-display">
+                <div id="letterBodyContainer"
+                    class="space-y-4 text-stone-800 text-[17px] sm:text-lg leading-relaxed font-serif-display">
                     <!-- Populated via JS -->
                 </div>
 
                 <!-- Signature -->
                 <div class="mt-7 sm:mt-8 pt-4 flex flex-col items-end text-right">
                     <p class="font-serif-display italic text-stone-600 text-base">Thương em thật nhiều,</p>
-                    <p id="letterSenderName" class="font-handwriting text-3xl sm:text-4xl text-rose-900 mt-1">Anh của em</p>
+                    <p id="letterSenderName" class="font-handwriting text-3xl sm:text-4xl text-rose-900 mt-1">Nẻd của em
+                    </p>
                 </div>
             </div>
         </section>
@@ -478,23 +545,30 @@
             </div>
 
             <!-- Stylized Minimalist Ornament Bar / Tree Garland -->
-            <div class="relative bg-white/5 backdrop-blur-md border border-amber-200/20 rounded-3xl p-4 sm:p-8 shadow-xl">
+            <div
+                class="relative bg-white/5 backdrop-blur-md border border-amber-200/20 rounded-3xl p-4 sm:p-8 shadow-xl">
                 <!-- Decorative Golden Garland Line -->
-                <div class="hidden sm:block absolute top-6 left-10 right-10 h-0.5 bg-gradient-to-r from-transparent via-amber-300/40 to-transparent"></div>
+                <div
+                    class="hidden sm:block absolute top-6 left-10 right-10 h-0.5 bg-gradient-to-r from-transparent via-amber-300/40 to-transparent">
+                </div>
 
                 <div id="ornamentsGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-6 relative z-10">
                     <!-- Ornaments injected by JS -->
                 </div>
 
                 <!-- Active Memory Card Display -->
-                <div id="memoryDisplayCard" class="mt-5 sm:mt-6 p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-rose-950/80 to-stone-900/90 border border-amber-300/30 text-center transition-all duration-300">
-                    <div class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-amber-300/15 text-amber-300 mb-2">
+                <div id="memoryDisplayCard"
+                    class="mt-5 sm:mt-6 p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-rose-950/80 to-stone-900/90 border border-amber-300/30 text-center transition-all duration-300">
+                    <div
+                        class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-amber-300/15 text-amber-300 mb-2">
                         <i id="memoryCardIcon" data-lucide="sparkles" class="w-5 h-5"></i>
                     </div>
-                    <h4 id="memoryCardTitle" class="font-serif-display text-xl sm:text-2xl font-semibold text-amber-200">
+                    <h4 id="memoryCardTitle"
+                        class="font-serif-display text-xl sm:text-2xl font-semibold text-amber-200">
                         Chạm vào một quả châu nhé!
                     </h4>
-                    <p id="memoryCardText" class="text-stone-200 text-sm sm:text-base mt-1.5 max-w-lg mx-auto leading-relaxed">
+                    <p id="memoryCardText"
+                        class="text-stone-200 text-sm sm:text-base mt-1.5 max-w-lg mx-auto leading-relaxed">
                         Mỗi quả châu là một điều đặc biệt về em trong suốt 1 tháng qua.
                     </p>
                 </div>
@@ -511,8 +585,10 @@
             </div>
 
             <!-- Unopened Gift Box -->
-            <div id="giftBoxClosed" onclick="openGiftBox()" class="gift-wobble cursor-pointer mx-auto max-w-sm bg-gradient-to-b from-rose-900/70 to-rose-950/90 border border-amber-300/35 rounded-3xl p-7 sm:p-8 shadow-2xl transition active:scale-95 hover:border-amber-300/70">
-                <div class="w-16 h-16 sm:w-20 sm:h-20 mx-auto rounded-2xl bg-gradient-to-tr from-amber-400 to-amber-200 flex items-center justify-center shadow-lg shadow-amber-500/30 mb-4">
+            <div id="giftBoxClosed" onclick="openGiftBox()"
+                class="gift-wobble cursor-pointer mx-auto max-w-sm bg-gradient-to-b from-rose-900/70 to-rose-950/90 border border-amber-300/35 rounded-3xl p-7 sm:p-8 shadow-2xl transition active:scale-95 hover:border-amber-300/70">
+                <div
+                    class="w-16 h-16 sm:w-20 sm:h-20 mx-auto rounded-2xl bg-gradient-to-tr from-amber-400 to-amber-200 flex items-center justify-center shadow-lg shadow-amber-500/30 mb-4">
                     <i data-lucide="gift" class="w-9 h-9 sm:w-10 sm:h-10 text-rose-950"></i>
                 </div>
                 <p class="font-serif-display text-xl text-amber-100 font-semibold">Hộp quà bí mật của em</p>
@@ -521,27 +597,32 @@
 
             <!-- Opened Christmas Date Voucher -->
             <div id="giftBoxOpened" class="hidden mx-auto max-w-md">
-                <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#fdf8ee] via-[#f7ebd4] to-[#eedbb8] text-stone-900 p-5 sm:p-8 shadow-2xl border-2 border-amber-400">
+                <div
+                    class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#fdf8ee] via-[#f7ebd4] to-[#eedbb8] text-stone-900 p-5 sm:p-8 shadow-2xl border-2 border-amber-400">
                     <!-- Ticket Cutouts -->
                     <div class="absolute top-1/2 -left-3 w-6 h-6 rounded-full bg-[#0d1b1e] -translate-y-1/2"></div>
                     <div class="absolute top-1/2 -right-3 w-6 h-6 rounded-full bg-[#0d1b1e] -translate-y-1/2"></div>
 
                     <div class="border border-dashed border-amber-700/40 rounded-2xl p-4 sm:p-5 space-y-3">
-                        <div class="flex items-center justify-center gap-1.5 sm:gap-2 text-rose-800 text-[11px] sm:text-xs font-bold uppercase tracking-widest">
+                        <div
+                            class="flex items-center justify-center gap-1.5 sm:gap-2 text-rose-800 text-[11px] sm:text-xs font-bold uppercase tracking-widest">
                             <i data-lucide="ticket" class="w-4 h-4 shrink-0"></i>
                             <span>Phiếu Hẹn Hò Giáng Sinh Đặc Biệt</span>
                         </div>
 
-                        <h4 id="voucherTitle" class="font-serif-display text-2xl sm:text-3xl font-bold text-rose-950 leading-snug">
+                        <h4 id="voucherTitle"
+                            class="font-serif-display text-2xl sm:text-3xl font-bold text-rose-950 leading-snug">
                             Một Buổi Tối Noel Ấm Áp Cùng Nhau
                         </h4>
 
                         <p id="voucherDesc" class="text-sm text-stone-700 leading-relaxed">
-                            Có giá trị quy đổi bất cứ lúc nào em muốn: một buổi dạo phố ngắm đèn Giáng Sinh, một ly cacao nóng, và một điều ước bất kỳ do em chọn!
+                            Có giá trị quy đổi bất cứ lúc nào em muốn: một buổi dạo phố ngắm đèn Giáng Sinh, một ly
+                            cacao nóng, và một điều ước bất kỳ do em chọn!
                         </p>
 
                         <div class="pt-3">
-                            <button id="redeemBtn" onclick="redeemVoucher()" class="w-full py-3.5 px-4 rounded-xl bg-rose-800 hover:bg-rose-900 text-amber-50 font-semibold text-sm shadow-md transition active:scale-95 flex items-center justify-center gap-2">
+                            <button id="redeemBtn" onclick="redeemVoucher()"
+                                class="w-full py-3.5 px-4 rounded-xl bg-rose-800 hover:bg-rose-900 text-amber-50 font-semibold text-sm shadow-md transition active:scale-95 flex items-center justify-center gap-2">
                                 <i data-lucide="heart-handshake" class="w-4 h-4 shrink-0"></i>
                                 <span id="redeemBtnText">Em đồng ý nhận món quà này ❤️</span>
                             </button>
@@ -558,14 +639,18 @@
     </div>
 
     <!-- CUSTOMIZE MODAL (Allows sender to personalize names, date, letter & gift) -->
-    <div id="customizeModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4 overflow-y-auto">
-        <div class="bg-[#132224] border-t sm:border border-amber-300/30 rounded-t-3xl sm:rounded-3xl max-w-lg w-full p-5 sm:p-7 text-stone-100 shadow-2xl space-y-4 max-h-[92dvh] flex flex-col">
+    <div id="customizeModal"
+        class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4 overflow-y-auto">
+        <div
+            class="bg-[#132224] border-t sm:border border-amber-300/30 rounded-t-3xl sm:rounded-3xl max-w-lg w-full p-5 sm:p-7 text-stone-100 shadow-2xl space-y-4 max-h-[92dvh] flex flex-col">
             <div class="flex items-center justify-between border-b border-white/10 pb-3 shrink-0">
                 <div class="flex items-center gap-2">
                     <i data-lucide="sparkles" class="w-5 h-5 text-amber-300"></i>
-                    <h3 class="font-serif-display text-xl sm:text-2xl font-semibold text-amber-100">Tùy Chỉnh Thiệp Của Bạn</h3>
+                    <h3 class="font-serif-display text-xl sm:text-2xl font-semibold text-amber-100">Tùy Chỉnh Thiệp Của
+                        Bạn</h3>
                 </div>
-                <button onclick="closeCustomizeModal()" class="p-2 rounded-full hover:bg-white/10 text-stone-400 hover:text-white active:scale-95">
+                <button onclick="closeCustomizeModal()"
+                    class="p-2 rounded-full hover:bg-white/10 text-stone-400 hover:text-white active:scale-95">
                     <i data-lucide="x" class="w-5 h-5"></i>
                 </button>
             </div>
@@ -573,40 +658,52 @@
             <div class="space-y-3.5 text-sm overflow-y-auto pr-1 flex-1">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
-                        <label class="block text-xs text-amber-200/80 mb-1">Tên bạn nữ (Người nhận)</label>
-                        <input id="inputRecipient" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-black/30 border border-white/15 focus:border-amber-300 outline-none text-white text-base" placeholder="VD: Minh Anh">
+                        <label class="block text-xs text-amber-200/80 mb-1">Chíp tồ</label>
+                        <input id="inputRecipient" type="text"
+                            class="w-full px-3.5 py-2.5 rounded-xl bg-black/30 border border-white/15 focus:border-amber-300 outline-none text-white text-base"
+                            placeholder="VD: Minh Anh">
                     </div>
                     <div>
-                        <label class="block text-xs text-amber-200/80 mb-1">Tên bạn (Người gửi)</label>
-                        <input id="inputSender" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-black/30 border border-white/15 focus:border-amber-300 outline-none text-white text-base" placeholder="VD: Hoàng Nam">
+                        <label class="block text-xs text-amber-200/80 mb-1">Nẻd</label>
+                        <input id="inputSender" type="text"
+                            class="w-full px-3.5 py-2.5 rounded-xl bg-black/30 border border-white/15 focus:border-amber-300 outline-none text-white text-base"
+                            placeholder="VD: Hoàng Nam">
                     </div>
                 </div>
 
                 <div>
                     <label class="block text-xs text-amber-200/80 mb-1">Ngày bắt đầu quen nhau</label>
-                    <input id="inputStartDate" type="date" class="w-full px-3.5 py-2.5 rounded-xl bg-black/30 border border-white/15 focus:border-amber-300 outline-none text-white text-base">
+                    <input id="inputStartDate" type="date"
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-black/30 border border-white/15 focus:border-amber-300 outline-none text-white text-base">
                 </div>
 
                 <div>
-                    <label class="block text-xs text-amber-200/80 mb-1">Nội dung thư tay (Mỗi đoạn cách nhau 1 dòng trống)</label>
-                    <textarea id="inputLetter" rows="4" class="w-full px-3.5 py-2.5 rounded-xl bg-black/30 border border-white/15 focus:border-amber-300 outline-none text-white text-base leading-relaxed"></textarea>
+                    <label class="block text-xs text-amber-200/80 mb-1">Nội dung thư tay (Mỗi đoạn cách nhau 1 dòng
+                        trống)</label>
+                    <textarea id="inputLetter" rows="4"
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-black/30 border border-white/15 focus:border-amber-300 outline-none text-white text-base leading-relaxed"></textarea>
                 </div>
 
                 <div>
                     <label class="block text-xs text-amber-200/80 mb-1">Nội dung Phiếu Hẹn Hò / Quà Tặng</label>
-                    <input id="inputVoucher" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-black/30 border border-white/15 focus:border-amber-300 outline-none text-white text-base">
+                    <input id="inputVoucher" type="text"
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-black/30 border border-white/15 focus:border-amber-300 outline-none text-white text-base">
                 </div>
             </div>
 
-            <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5 pt-3 border-t border-white/10 shrink-0">
-                <button onclick="copyShareableLink()" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-amber-200 text-xs font-medium flex items-center justify-center gap-1.5 transition active:scale-95">
+            <div
+                class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5 pt-3 border-t border-white/10 shrink-0">
+                <button onclick="copyShareableLink()"
+                    class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-amber-200 text-xs font-medium flex items-center justify-center gap-1.5 transition active:scale-95">
                     <i data-lucide="link" class="w-4 h-4"></i>
                     <span id="copyLinkText">Sao chép link gửi nàng</span>
                 </button>
 
                 <div class="flex items-center justify-end gap-2">
-                    <button onclick="resetToDefault()" class="px-3.5 py-2.5 rounded-xl text-xs text-stone-400 hover:text-white">Mặc định</button>
-                    <button onclick="saveCustomization()" class="flex-1 sm:flex-initial px-5 py-2.5 rounded-xl bg-amber-300 hover:bg-amber-200 text-stone-950 font-semibold text-sm shadow-md transition active:scale-95">
+                    <button onclick="resetToDefault()"
+                        class="px-3.5 py-2.5 rounded-xl text-xs text-stone-400 hover:text-white">Mặc định</button>
+                    <button onclick="saveCustomization()"
+                        class="flex-1 sm:flex-initial px-5 py-2.5 rounded-xl bg-amber-300 hover:bg-amber-200 text-stone-950 font-semibold text-sm shadow-md transition active:scale-95">
                         Lưu thay đổi
                     </button>
                 </div>
@@ -615,7 +712,8 @@
     </div>
 
     <!-- Toast Notification -->
-    <div id="toastBanner" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 w-max max-w-[90vw] text-center px-5 py-2.5 rounded-full bg-amber-200 text-stone-950 font-medium text-xs sm:text-sm shadow-xl opacity-0 pointer-events-none transition-all duration-300">
+    <div id="toastBanner"
+        class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 w-max max-w-[90vw] text-center px-5 py-2.5 rounded-full bg-amber-200 text-stone-950 font-medium text-xs sm:text-sm shadow-xl opacity-0 pointer-events-none transition-all duration-300">
         Đã lưu thay đổi!
     </div>
 
@@ -625,7 +723,7 @@
             recipient: "Chíp",
             sender: "Anh",
             startDate: "2026-11-01", // Fixed default start date: 01/11/2026
-            letter: `Vậy là tụi mình đã đi cùng nhau trọn vẹn 1 tháng đầu tiên rồi đó Chíp nhỉ. Thời gian không quá dài, nhưng cũng đủ để anh nhận ra từ khi có Chíp xuất hiện, những ngày bình thường nhất cũng bỗng dưng trở nên thật đặc biệt.\n\nGiáng Sinh năm nay thật ấm áp vì đây là mùa Noel đầu tiên anh có Chíp bên cạnh. Thay vì một tấm thiệp giấy truyền thống, anh viết góc nhỏ này để lưu giữ lại cảm xúc của chúng mình ngay lúc này — những buổi trò chuyện quên giờ, những nụ cười của Chíp khiến mọi mệt mỏi của anh tan biến.\n\nCảm ơn Chíp đã đến, đã dịu dàng và cho anh cơ hội được thương em. Chúc cô gái của anh một mùa Giáng Sinh thật bình yên, rạng rỡ và luôn hạnh phúc. Mong rằng không chỉ 1 tháng hay 1 mùa Noel, mà thật nhiều mùa đông sau nữa, người nắm tay Chíp vẫn luôn là anh.`,
+            letter: `Vậy là tụi mình đã chính thức đi cùng nhau hơn 1 tháng đầu tiên rồi đó Chíp nhỉ. Thời gian không quá dài, nhưng cũng đủ để anh nhận ra từ khi có Chíp xuất hiện, những ngày tồi tệ nhất cũng tự nhiên thật hạnh phúc.\n\nGiáng Sinh năm nay không còn lủi thủi như những năm trước nữa mà đã có Chíp bên cạnh. Thay vì một tấm thiệp giấy truyền thống, anh viết góc nhỏ này để Chíp có thể lấy ra đọc bất cứ lúc nào — những buổi trò chuyện quên giờ, những nụ cười của Chíp khiến ngày dài của anh thoải mái hơn rất nhìu.\n\nCảm ơn Chíp đã đến, đã dịu dàng và cho anh cơ hội được thương em. Chúc cô gái của anh một mùa Giáng Sinh thật bình yên, rạng rỡ và luôn hạnh phúc. Mong rằng không chỉ 1 tháng hay 1 mùa Noel, mà thật nhiều mùa đông sau nữa, người nắm tay Chíp vẫn luôn là anh.`,
             voucher: "Có giá trị quy đổi bất cứ lúc nào Chíp muốn: một buổi dạo phố ngắm đèn Giáng Sinh, một ly cacao nóng, và một điều ước bất kỳ do Chíp chọn!",
             redeemed: false
         };
@@ -636,7 +734,7 @@
                 color: "from-rose-600 to-rose-900",
                 label: "Nụ cười",
                 title: "Nụ cười làm ấm cả mùa đông",
-                text: "Mỗi lần em cười, mọi bộn bề trong ngày của anh đều nhẹ đi. Với anh, đó là ánh đèn Giáng Sinh đẹp nhất."
+                text: "Mỗi lần Chíp cười, đối với anh đấy là nụ cười đẹp nhất rùi"
             },
             {
                 icon: "heart",
@@ -657,7 +755,7 @@
                 color: "from-red-700 to-amber-900",
                 label: "Tương lai",
                 title: "Những mùa Noel phía trước",
-                text: "1 tháng mới chỉ là chương mở đầu thật đẹp. Anh mong chúng mình sẽ còn viết tiếp thật nhiều trang kỉ niệm cùng nhau."
+                text: "1 tháng mới chỉ là chương mở đầu thật đẹp. Anh mong chúng mình sẽ còn có nhiều kỉ niệm đẹp cùng nhau."
             }
         ];
 
@@ -863,7 +961,7 @@
             cardData.redeemed = true;
             try {
                 localStorage.setItem("noel_1month_card_v1", JSON.stringify(cardData));
-            } catch (e) {}
+            } catch (e) { }
             updateRedeemedUI();
             playSoftBell();
             showToast("Đã xác nhận! Hẹn em một buổi tối Giáng Sinh thật đẹp ❤️");
@@ -955,7 +1053,7 @@
             try {
                 initAudioContext();
                 playMusicBoxNote(523.25, 0.5);
-            } catch (e) {}
+            } catch (e) { }
         }
 
         function scheduleNextNote() {
@@ -1033,7 +1131,7 @@
 
             try {
                 localStorage.setItem("noel_1month_card_v1", JSON.stringify(cardData));
-            } catch (e) {}
+            } catch (e) { }
             renderCardContent();
             updateCounter();
             closeCustomizeModal();
@@ -1044,7 +1142,7 @@
             cardData = { ...DEFAULT_DATA };
             try {
                 localStorage.removeItem("noel_1month_card_v1");
-            } catch (e) {}
+            } catch (e) { }
             window.history.replaceState({}, "", window.location.pathname);
             openCustomizeModal();
             renderCardContent();
@@ -1182,4 +1280,5 @@
         }
     </script>
 </body>
+
 </html>
